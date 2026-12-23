@@ -26,7 +26,9 @@ for which some n+1, …, n+k ≤ x have pairwise distinct τ values
 
 ## Evidence
 
-Repository package: README.md (statement, method, novelty caveat),
+Repository: https://github.com/davidbp87-droid/erdos-945-distinct-divisor-runs
+
+Package contents: README.md (statement, method, novelty caveat),
 census.c (segmented census), census_alt.c (independent linear-sieve
 cross-check, byte-identical on [1, 2·10^7]), verify.py (independent
 Pollard-rho factorisation of all record windows and the witness,
