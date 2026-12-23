@@ -1,0 +1,29 @@
+record len=1 start=1 end=1
+record len=2 start=1 end=2
+record len=3 start=4 end=6
+record len=4 start=9 end=12
+record len=5 start=45 end=49
+record len=6 start=76 end=81
+record len=7 start=270 end=276
+record len=8 start=2204 end=2211
+record len=9 start=3718 end=3726
+record len=10 start=95499 end=95508
+record len=11 start=590890 end=590900
+record len=12 start=16023339 end=16023350
+record len=13 start=16475964 end=16475976
+record len=14 start=1745175039 end=1745175052
+range 1 2000000000 best 14 start 1745175039
+exact_run_len 1 endings 186301601 first_start 1
+exact_run_len 2 endings 366131670 first_start 1
+exact_run_len 3 endings 435730323 first_start 4
+exact_run_len 4 endings 408852131 first_start 9
+exact_run_len 5 endings 295948992 first_start 45
+exact_run_len 6 endings 182305576 first_start 76
+exact_run_len 7 endings 86443317 first_start 270
+exact_run_len 8 endings 28930784 first_start 2204
+exact_run_len 9 endings 7714709 first_start 3718
+exact_run_len 10 endings 1473927 first_start 95499
+exact_run_len 11 endings 159530 first_start 590890
+exact_run_len 12 endings 7060 first_start 16023339
+exact_run_len 13 endings 378 first_start 16475964
+exact_run_len 14 endings 2 first_start 1745175039
