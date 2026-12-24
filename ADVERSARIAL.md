@@ -32,3 +32,6 @@
   or longer witness cannot be excluded. The submission states this.
 - **Scope.** Finite partial result; growth of F(x) and the
   (log x)^{O(1)} question remain open; no prize claimed.
+
+
+Correction (2026-12-24, review xxk996): OEIS A048892 already lists all these records and runs up to length 18, with length 15 first at 31,287,652,672. The computations are correct but not new; novelty is withdrawn.

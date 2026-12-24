@@ -42,3 +42,6 @@ explicit length-15 witness; the claim is made subject to that dated
 search.
 
 Signed: David Balsa
+
+
+Correction (2026-12-24, review xxk996): OEIS A048892 already lists all these records and runs up to length 18, with length 15 first at 31,287,652,672. The computations are correct but not new; novelty is withdrawn.

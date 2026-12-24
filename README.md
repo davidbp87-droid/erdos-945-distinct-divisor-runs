@@ -78,3 +78,6 @@ python3 verify.py
 Prepared with AI assistance (Muse Spark 1.3) at the authorisation of
 David Balsa <davidbp87@gmail.com>, who did not personally check the
 mathematics. Not peer reviewed. Finite partial result only.
+
+
+Correction (2026-12-24, review xxk996): OEIS A048892 already lists all these records and runs up to length 18, with length 15 first at 31,287,652,672. The computations are correct but not new; novelty is withdrawn.
